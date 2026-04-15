@@ -1,0 +1,51 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Java sources
+*.java text diff=java eol=lf
+*.gradle text diff=java eol=lf
+*.gradle.kts text diff=java eol=lf
+
+# JSON files
+*.json text eol=lf
+
+# Properties files
+*.properties text eol=lf
+
+# These files are text and should be normalized (Convert crlf => lf)
+*.css text eol=lf
+*.df text eol=lf
+*.htm text eol=lf
+*.html text eol=lf
+*.js text eol=lf
+*.jsp text eol=lf
+*.jspf text eol=lf
+*.jspx text eol=lf
+*.tld text eol=lf
+*.xml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+# Disable autocrlf on generated files, they always generate with LF
+src/generated/**/.cache/cache text eol=lf
+src/generated/**/*.json text eol=lf
+
+# These files are binary and should be left untouched
+# (binary is a macro for -text -diff)
+*.class binary
+*.dll binary
+*.ear binary
+*.jar binary
+*.so binary
+*.war binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.mo binary
+*.pdf binary
+*.zip binary
+*.rar binary
+*.tar binary
+*.gz binary
